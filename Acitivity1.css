@@ -1,0 +1,78 @@
+body {
+
+    background-color: rgb(190, 226, 71);
+
+    background-image: linear-gradient(to bottom, rgb(16, 153, 18), rgb(196, 196, 8));
+
+    background-repeat: no-repeat;
+
+    background-position: top center;
+
+    font-family: calibri, sans-serif;
+
+}
+
+
+.Starter-page {
+
+    background-image: linear-gradient(to right, rgb(8, 255, 214), rgb(17, 255, 13));
+
+    border-radius: 12px;
+
+    text-align: center;
+
+    color: rgb(0, 0, 0);
+
+}
+
+
+.Weather-card h2{
+
+    background-image: linear-gradient(to right, rgb(255, 255, 255), rgb(0, 0, 0));
+    
+        border-radius: 100px;
+    
+        text-align: center;
+    
+        color: rgb(0, 0, 0);
+}
+
+
+.Forcast h2 {
+
+    color: rgb(0, 0, 0);
+
+}
+.Sun{
+
+    width: 60px;
+
+    height: 60px;
+
+    background-color: yellow;
+
+    border-radius: 50%;
+
+    animation: twinkle 2s infinite alternate;
+}
+
+
+@keyframes twinkle {
+
+    from {
+        background-color: rgb(250, 250, 22);
+    }
+
+    to {
+        background-color: rgb(255, 131, 22);
+    }
+
+}
+
+
+.footer-text {
+
+    text-align: center;
+    font-family: monospace, sans-serif;
+    color: rgb(0, 0, 0);
+}
